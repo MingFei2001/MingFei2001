@@ -22,8 +22,6 @@ Bash script I made to automate setting up a Debian-based systems.
 Python script to stress test SFTP server connection limit and speed.
 +  [HeyAPI](https://github.com/MingFei2001/HeyAPI) -
 A web server built with golang to explore the backend programming and API endpoints
-+  [PokeCLI](https://github.com/MingFei2001/pokecli) -
-A tiny C program to print Pokemon sprite on your terminal.
 +  [Capstone - Cloud Automation](https://github.com/MingFei2001/capstone-website) -
 Set up a scalable and reliable web application with AWS.
 +  [Dotfiles](https://github.com/MingFei2001/dotfiles) -
