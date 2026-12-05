@@ -22,22 +22,25 @@ Bash script I made to automate setting up a Debian-based systems.
 Python script to stress test SFTP server connection limit and speed.
 +  [HeyAPI](https://github.com/MingFei2001/HeyAPI) -
 A web server built with golang to explore the backend programming and API endpoints
-+  [Capstone - Cloud Automation](https://github.com/MingFei2001/capstone-website) -
-Set up a scalable and reliable web application with AWS.
++  [Dell Server QA Automation](https://github.com/MingFei2001/Dell-Server-QA-Automation) -
+Dashboard for collecting Dell server logs through the iDRAC Redfish API.
++  [Portfolio](https://github.com/MingFei2001/mingfei2001.github.io) -
+Personal portfolio website built with HTML and CSS.
++  [ColorSchema](https://github.com/MingFei2001/colorschema) -
+Color schemes in multiple formats for tools and applications.
 +  [Dotfiles](https://github.com/MingFei2001/dotfiles) -
 Check out how I waste my time on ricing my Linux desktop.
-+  [Pandoc CSS](https://github.com/MingFei2001/pandoc-css) -
-CSS stylesheets to theme your Markdown documents with Pandoc.
-+  [tsc](https://github.com/MingFei2001/tsc) -
-A Tailscale CLI wrapper to simplify frequently used command (e.g. `up`, `down`, `status`)
 
 
-## 🗣️ Facts
-+ **Neovim** is the best text editor (*Zed is a close second*)
-+ **Linux** is the best operating system (*Windows is **NOT** a close second*)
-+ Rust isn't gonna save you from skill issue (*Real G uses only C and made **Linux***)
+## 🗣️ My two cents
++ **Editor:** Neovim, with Zed a close second.
++ **Operating system:** Linux, of course.
++ **Philosophy:** As systems get smarter, fundamentals matter more. Someone still has to plug in the cable.
+
+## 🎈Interests
+
+<img src="interests.svg" alt="Interests: anime, gaming (Pokémon, RPG, anime), IEMs and wired headphones, and mechanical keyboards." width="640">
 
 ## Contact Me
 + Email: minfei2001@gmail.com
-+ Discord: _mingfei
-+ Instagram: [tham_ming_fei](https://www.instagram.com/tham_ming_fei/)
++ LinkedIn: [mingfei-tham](https://www.linkedin.com/in/mingfei-tham/)
