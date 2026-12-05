@@ -1,4 +1,4 @@
-<img width="1816" height="683" alt="image" src="https://github.com/user-attachments/assets/f5ced930-8e24-48e3-ad8b-9c5eb79b22f6" /><img width="1816" height="683" alt="image" src="https://github.com/user-attachments/assets/c3fc376f-fa43-45c4-aae0-df0962f29ea9" /># 👋 Hi there, I am Mingfei
+# 👋 Hi there, I am Mingfei
 
 > Obsessed with tools and technology and wasted too much time on engineering solutions instead of doing the original task.
 
