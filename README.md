@@ -39,7 +39,10 @@ Check out how I waste my time on ricing my Linux desktop.
 
 ## 🎈Interests
 
-<img src="interests.svg" alt="Interests: anime, gaming (Pokémon, RPG, anime), IEMs and wired headphones, and mechanical keyboards." width="640">
++ Anime
++ Gaming: Pokémon, RPGs, and anime
++ Audio: IEMs and wired headphones
++ Mechanical keyboards
 
 ## Contact Me
 + Email: minfei2001@gmail.com
