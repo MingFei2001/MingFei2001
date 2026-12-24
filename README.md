@@ -24,6 +24,8 @@ Python script to stress test SFTP server connection limit and speed.
 A web server built with golang to explore the backend programming and API endpoints
 +  [Dell Server QA Automation](https://github.com/MingFei2001/Dell-Server-QA-Automation) -
 Dashboard for collecting Dell server logs through the iDRAC Redfish API.
++  [Singapore Moto Guide](https://github.com/MingFei2001/singapore-moto-guide) -
+A personal motorcycle hobby project built with AI assistance.
 +  [Portfolio](https://github.com/MingFei2001/mingfei2001.github.io) -
 Personal portfolio website built with HTML and CSS.
 +  [ColorSchema](https://github.com/MingFei2001/colorschema) -
